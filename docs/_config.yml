@@ -1,0 +1,11 @@
+title: MFC Monitor
+description: Documentation for the Mi-Hy microbial fuel cell monitor
+url: https://mi-hy.github.io
+baseurl: /mfc-monitor-docs
+theme: minima
+header_pages:
+  - user-guide.md
+  - wiring.md
+  - setup.md
+  - grafana.md
+  - troubleshooting.md

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="738" height="189" viewBox="0 0 738 189">
+  <title>MFC01 water-quality sensor wiring</title>
+  <desc>The five ENV-SDS sensor circuits share the switched I²C bank on HAT v2 connectors J11 through J16.</desc>
+  <rect width="738" height="189" rx="12" fill="#f6f8fc" />
+  <rect x="18" y="16" width="702" height="53" rx="8" fill="#dce8f8" />
+  <text x="32" y="39" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">MFC01 · HAT v2</text>
+  <text x="32" y="57" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">J11–J16 · switched I²C for the EZO carriers</text>
+  <path d="M87 69V100" stroke="#6950bd" stroke-width="2" />
+  <rect x="18" y="100" width="138" height="54" rx="7" fill="#f7e0ec" />
+  <text x="87" y="122" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">pH</text>
+  <text x="87" y="141" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">0x63</text>
+  <path d="M228 69V100" stroke="#6950bd" stroke-width="2" />
+  <rect x="159" y="100" width="138" height="54" rx="7" fill="#f7e0ec" />
+  <text x="228" y="122" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">ORP</text>
+  <text x="228" y="141" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">0x62</text>
+  <path d="M369 69V100" stroke="#6950bd" stroke-width="2" />
+  <rect x="300" y="100" width="138" height="54" rx="7" fill="#f7e0ec" />
+  <text x="369" y="122" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Dissolved oxygen</text>
+  <text x="369" y="141" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">0x61</text>
+  <path d="M510 69V100" stroke="#6950bd" stroke-width="2" />
+  <rect x="441" y="100" width="138" height="54" rx="7" fill="#f7e0ec" />
+  <text x="510" y="122" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Conductivity</text>
+  <text x="510" y="141" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">0x64</text>
+  <path d="M651 69V100" stroke="#6950bd" stroke-width="2" />
+  <rect x="582" y="100" width="138" height="54" rx="7" fill="#f7e0ec" />
+  <text x="651" y="122" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">RTD temperature</text>
+  <text x="651" y="141" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">0x66</text>
+  <text x="18" y="175" fill="#26364a" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start">Atlas Scientific ENV-SDS kit · default circuit addresses</text>
+</svg>

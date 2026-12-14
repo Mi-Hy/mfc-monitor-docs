@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="292" viewBox="0 0 740 292" role="img" aria-labelledby="title description">
+  <title id="title">Series and parallel patch boards</title>
+  <desc id="description">In series the channels connect end to end as one chain. In parallel every channel connects across the same positive and return connections. Each block represents the corresponding channel on the patch board.</desc>
+  <defs>
+    <rect id="cell" width="57" height="28" rx="6" fill="#ffffff" stroke="#adbac8"/>
+    <g id="channels">
+      <use href="#cell" x="92"/><text x="120" y="19">C1</text>
+      <use href="#cell" x="163"/><text x="191" y="19">C2</text>
+      <use href="#cell" x="234"/><text x="262" y="19">C3</text>
+      <use href="#cell" x="305"/><text x="333" y="19">C4</text>
+      <use href="#cell" x="376"/><text x="404" y="19">C5</text>
+      <use href="#cell" x="447"/><text x="475" y="19">C6</text>
+      <use href="#cell" x="518"/><text x="546" y="19">C7</text>
+      <use href="#cell" x="589"/><text x="617" y="19">C8</text>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="738" height="290" rx="16" fill="#f5f7fb" stroke="#d8e0ec"/>
+  <g font-family="system-ui, sans-serif" fill="#18283c">
+    <text x="24" y="36" font-size="18" font-weight="700">Series</text>
+    <text x="24" y="57" font-size="13">One chain from C1 through C8</text>
+    <path d="M66 89H673" fill="none" stroke="#54647a" stroke-width="2.5"/>
+    <use href="#channels" y="75" font-size="13" text-anchor="middle"/>
+    <text x="57" y="95" font-size="18" font-weight="700" text-anchor="end">−</text>
+    <text x="681" y="95" font-size="18" font-weight="700" fill="#b72e35">+</text>
+    <path d="M24 128H716" stroke="#d8e0ec"/>
+    <text x="24" y="160" font-size="18" font-weight="700">Parallel</text>
+    <text x="24" y="181" font-size="13">Each channel connects across the same two lines</text>
+    <path d="M66 202H657M120 202V222M191 202V222M262 202V222M333 202V222M404 202V222M475 202V222M546 202V222M617 202V222" fill="none" stroke="#b72e35" stroke-width="2.5"/>
+    <path d="M66 270H657M120 250V270M191 250V270M262 250V270M333 250V270M404 250V270M475 250V270M546 250V270M617 250V270" fill="none" stroke="#54647a" stroke-width="2.5"/>
+    <use href="#channels" y="222" font-size="13" text-anchor="middle"/>
+    <text x="57" y="208" font-size="18" font-weight="700" fill="#b72e35" text-anchor="end">+</text>
+    <text x="57" y="276" font-size="18" font-weight="700" text-anchor="end">−</text>
+  </g>
+</svg>
