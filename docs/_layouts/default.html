@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta name="theme-color" content="#F5F0DF">
+    <title>{{ page.title | escape }}{% unless page.url == "/" %} · {{ site.title | escape }}{% endunless %}</title>
+    <link rel="stylesheet" href="{{ '/assets/mihy.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header frame">
+      <a class="site-brand" href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>
+        <span class="brand-mark">Mi-Hy</span>
+        <span>{{ site.title | escape }}</span>
+      </a>
+      <nav class="site-nav" aria-label="Documentation">
+        {% for path in site.header_pages %}
+          {% assign item = site.pages | where: "path", path | first %}
+          {% if item %}
+            <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+    </header>
+    <main id="main-content" class="frame" tabindex="-1">
+      {{ content }}
+    </main>
+    <footer class="site-footer frame">
+      <a href="{{ '/' | relative_url }}">MFC Monitor documentation</a>
+      <a href="https://github.com/Mi-Hy/mfc-monitor-docs">Documentation on GitHub</a>
+    </footer>
+  </body>
+</html>
