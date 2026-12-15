@@ -10,7 +10,8 @@ description: Operate the eight-channel MFC Monitor, review MFC01 wiring, or expl
     <p>Measure voltage and current from up to eight microbial fuel cells, control their loads, and track feed-tank conditions.</p>
     <div class="hero-actions">
       <a class="action action-primary" href="{{ '/user-guide/' | relative_url }}">Open the user guide <span aria-hidden="true">→</span></a>
-      <a class="action" href="https://grafana.dramcoserver.be/public-dashboards/04406d26b8bc4e8185402c5f2b8dda37">View the public dashboard <span aria-hidden="true">↗</span></a>
+      <a class="action" href="https://grafana.dramcoserver.be/public-dashboards/26a486ae76ec4ea5b211697d573ac41a">View the public dashboard MFC01 <span aria-hidden="true">↗</span></a>
+      <a class="action" href="https://grafana.dramcoserver.be/public-dashboards/04406d26b8bc4e8185402c5f2b8dda37">View the public dashboard MFC02 <span aria-hidden="true">↗</span></a>
     </div>
   </div>
   <section class="measurement-flow" aria-labelledby="measurement-path">
