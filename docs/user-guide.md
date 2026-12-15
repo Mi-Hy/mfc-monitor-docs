@@ -8,7 +8,7 @@ Use the Raspberry Pi web interface to run the monitor. For a first visit, open *
 
 ## Connect to the monitor
 
-1. On the controller's local network, open the address supplied by your lab. The default Flask port is `5000`, for example `http://mfc-pi.local:5000/` if your Pi uses that hostname.
+1. On the controller's local network, open the address supplied by your lab. The default Flask port is `5000`, for example `http://mfc<setrup-number>.local:5000/` if your Pi uses that hostname.
 2. Sign in with the credentials supplied by the device administrator.
 3. In **General configuration**, confirm that the displayed date and UTC time are current and that the clock advances. You can also open **Related tools** for links to InfluxDB and Grafana. If those links use a different installation, use the URLs provided by your lab.
 
